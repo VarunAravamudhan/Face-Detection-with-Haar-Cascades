@@ -335,12 +335,24 @@ cv2.destroyAllWindows()
 
 ## Output
 
-1. Original grayscale images are loaded and displayed.
-2. Face detection is performed on images with and without glasses.
-3. Multiple faces are detected in the group photo.
-4. Frontal and side-face detection is performed using Haar Cascade classifiers.
-5. Eyes are detected and highlighted in the images.
-6. Real-time webcam video displays rectangles around detected faces.
+### Original grayscale images are loaded and displayed.
+
+<img width="1137" height="201" alt="image" src="https://github.com/user-attachments/assets/c79144ed-0d99-40ea-9a25-6217ed560cf9" />
+
+### Face detection is performed on images with and without glasses.
+
+<img width="752" height="700" alt="image" src="https://github.com/user-attachments/assets/4f775b2d-b354-4e6f-a044-c923e72a9a82" />
+
+### Frontal and side-face detection is performed using Haar Cascade classifiers.
+
+<img width="532" height="172" alt="image" src="https://github.com/user-attachments/assets/ae0671f7-c3f0-448a-9435-441c0ffaf30b" />
+
+### Eyes are detected and highlighted in the images.
+
+<img width="872" height="703" alt="image" src="https://github.com/user-attachments/assets/046973b0-4946-418c-aec5-9aa833943812" />
+
+### Real-time webcam video displays rectangles around detected faces.
+<img width="775" height="627" alt="image" src="https://github.com/user-attachments/assets/8104069b-a44a-418b-8720-2a2f500d042f" />
 
 ## Result
 
